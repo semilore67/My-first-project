@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="external.css">
+</head>
+<body>
+    <header class="header">
+    <h2 >Shop</h2>
+    <button class="cart-btn" onclick="openCartModal(cart)"> 🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
+    </header>
+    <div class="products" id="product"></div>
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+      <span class="close" onclick="closeModal('detailsModal')">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <img id="modalImage" src="" alt="">
+      <p id="modalDesc"></p>
+      <p><strong>Price: $<span id="modalPrice"></span></strong></p></div>
+    </div>
+    
+    <div id="cartModal" class="modal"><div class="modal-content">
+        <span class="close" onclick="closeModal('cartModal')">
+            &times;
+        </span>
+        <h3>
+            Your Cart
+        </h3>                                                                
+        <ul id="cartItems"></ul>
+        <p>Total: $ <span id="total">0</span></p>
+        <button class="pay-btn" onclick="openPaymentModal()">Proceed To Payment</button>
+    </div>
+</div>
+    <div id="paymentModal" class="modal"></div>
+     <div class="modal-content">
+      <span class="close" onclick="closeModal('paymentModal')">&times;</span>
+      <h3>Payment</h3>
+      <p>Dummy payment successful 🎉</p>
+    </div></div>
+</body>
+<script src="external.js"></script>
+</html>
+
+
+
+
+
+
+
+
+
+
+

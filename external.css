@@ -1,0 +1,136 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+.product {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.product img {
+  max-width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.product h3 {
+  font-size: 16px;
+  margin: 10px 0;
+}
+.product p {
+  font-size: 14px;
+  color: gray;
+}
+.product span {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+  color: green;
+}
+.cart-btn {
+  position: relative;
+  background:blue;
+  border: none;
+  padding: 10px 15px;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+}
+
+.modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(128, 128, 128, 0.144);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+    .modal-content img {
+      max-width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .close {
+      float: right;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    @keyframes fadeIn{ from {opacity: 0; transform: scale(0.9);}
+      to {opacity: 1; transform: scale(1);}}
+
+        ul { list-style: none; padding: 0; }
+    ul li {
+      margin: 5px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .remove-btn {
+      background: red;
+      border: none;
+      padding: 3px 7px;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .pay-btn {
+      background: orange;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 20px;
+    }
+
+    
+    .add-btn {
+      border: none;
+      background-color: blue;
+      color: white;
+      padding: 10px;
+
+    }
+
+  .details-btn {
+    border: none;
+      background-color: black;
+      color: white;
+      padding: 10px;
+  }
+
+  .details-container{
+    display: flex;
+    gap: 20px;
+    
+  }
